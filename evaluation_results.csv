@@ -1,0 +1,6 @@
+example,words,within_limit,new_numbers,judge_score,unsupported_claims,human_verdict
+Library,38,True,[],5,[],pending
+Study,39,True,[],5,[],pending
+Product,39,True,[],5,[],pending
+Meeting,40,True,[],5,[],pending
+Climate,37,True,[],4,"['The summary states temperatures will drop by 2 degrees Celsius in 15 years, whereas the source states temperatures could fall by *up to* 2 degrees Celsius *once the trees mature*, which *may* take 15 years.']",pending
